@@ -1,0 +1,6 @@
+{
+  "name": "一键锁屏",
+  "description": "轻量、极速的一键锁屏工具，支持桌面快捷方式、小组件与快捷设置磁贴，减少物理电源键损耗。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

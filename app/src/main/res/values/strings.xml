@@ -1,0 +1,67 @@
+<resources>
+    <string name="app_name">一键锁屏</string>
+    <string name="shortcut_lock_label">一键锁屏</string>
+    <string name="shortcut_lock_long_label">立即锁定屏幕</string>
+    <string name="tile_lock_label">一键锁屏</string>
+    <string name="widget_description">点击桌面图标即可立即锁定屏幕</string>
+    <string name="widget_tap_to_lock">锁屏</string>
+
+    <string name="device_admin_label">一键锁屏设备管理器</string>
+    <string name="device_admin_description">仅用于响应您的点击操作并立即关闭屏幕，不会收集或修改任何设备数据。</string>
+
+    <string name="status_active_badge">已就绪 · 锁屏权限已开启</string>
+    <string name="status_inactive_badge">未激活 · 需授权设备管理器</string>
+    <string name="hero_title_ready">轻触即锁，护航电源键</string>
+    <string name="hero_title_setup">开启一键锁屏权限</string>
+    <string name="hero_subtitle_ready">点击下方核心按钮，或通过桌面快捷方式、小组件、下拉磁贴随时熄屏。</string>
+    <string name="hero_subtitle_setup">Android 系统需要您授权「设备管理器」的锁屏权限，仅此一项最小权限，安全无后台。</string>
+
+    <string name="action_lock_now">立即锁屏</string>
+    <string name="action_activate_admin">前往授权激活</string>
+    <string name="action_cancel_countdown">取消倒计时 (%1$d秒)</string>
+    <string name="countdown_locking_hint">将在 %1$d 秒后自动锁屏</string>
+
+    <string name="stats_total_locks">累计锁屏</string>
+    <string name="stats_today_locks">今日锁屏</string>
+    <string name="stats_times_unit">次</string>
+
+    <string name="section_quick_entries">快捷入口</string>
+    <string name="entry_pin_shortcut_title">添加桌面快捷锁屏</string>
+    <string name="entry_pin_shortcut_desc">在桌面生成独立锁屏图标，点一下直接熄屏</string>
+    <string name="entry_widget_title">桌面小组件</string>
+    <string name="entry_widget_desc">长按桌面空白处添加「一键锁屏」小组件</string>
+    <string name="entry_tile_title">下拉控制中心磁贴</string>
+    <string name="entry_tile_desc">编辑系统下拉快捷开关，将「一键锁屏」拖入面板</string>
+
+    <string name="section_preferences">锁屏偏好</string>
+    <string name="pref_delay_title">延迟锁屏</string>
+    <string name="pref_delay_instant">立即</string>
+    <string name="pref_delay_3s">3 秒</string>
+    <string name="pref_delay_5s">5 秒</string>
+    <string name="pref_haptic_title">锁屏触感反馈</string>
+    <string name="pref_haptic_desc">触发锁屏时提供轻微震动反馈</string>
+    <string name="pref_auto_lock_title">打开应用时自动锁屏</string>
+    <string name="pref_auto_lock_desc">开启后，点击主图标将直接锁屏（可在倒计时内点击取消）</string>
+
+    <string name="section_device_manage">设备管理与卸载</string>
+    <string name="manage_deactivate_title">停用设备管理器</string>
+    <string name="manage_deactivate_desc">如需卸载本应用，请先停用设备管理器权限</string>
+    <string name="manage_deactivate_btn">停用权限</string>
+    <string name="manage_uninstall_btn">卸载应用</string>
+    <string name="manage_active_hint">当前已激活设备管理器</string>
+    <string name="manage_inactive_hint">设备管理器未激活，可直接卸载</string>
+
+    <string name="toast_shortcut_requested">已向桌面发送添加请求</string>
+    <string name="toast_shortcut_unsupported">当前桌面不支持自动固定，请手动添加小组件</string>
+    <string name="toast_admin_activated">设备管理器已激活，现在可以一键锁屏了</string>
+    <string name="toast_admin_deactivated">已停用设备管理器权限</string>
+    <string name="toast_need_admin_first">请先激活设备管理器权限</string>
+    <string name="toast_tile_hint">请下拉状态栏，点击编辑按钮添加「一键锁屏」磁贴</string>
+    <string name="toast_widget_added">已请求添加桌面小组件</string>
+    <string name="toast_widget_unsupported">请长按手机桌面空白处，从「小组件」中添加一键锁屏</string>
+    <string name="dialog_deactivate_title">停用锁屏权限？</string>
+    <string name="dialog_deactivate_msg">停用后一键锁屏功能将暂停，您可以随时重新激活，或直接卸载本应用。</string>
+    <string name="dialog_confirm">确认</string>
+    <string name="dialog_cancel">取消</string>
+    <string name="auto_lock_overlay_text">即将自动锁屏… 点此取消</string>
+</resources>
